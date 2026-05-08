@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{68F1C662-F0A8-4671-9719-D4C6E03A1D72}" SchemaVersion="133">
+	<DynamicDialogue>
+		<WorkUnit Name="Default Work Unit" ID="{68F1C662-F0A8-4671-9719-D4C6E03A1D72}" PersistMode="Standalone"/>
+	</DynamicDialogue>
+</WwiseDocument>

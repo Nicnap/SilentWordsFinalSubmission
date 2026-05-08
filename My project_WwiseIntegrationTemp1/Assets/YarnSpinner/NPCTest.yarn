@@ -1,0 +1,32 @@
+title: NPCTest
+position: -58,-177
+---
+Bob: This is test dialogue. How do you feel about that?
+-> Meh.
+    Aren't you eager to please.
+    <<jump NegativeResponse>>
+-> Great!
+    Ok too much
+    <<jump PositiveResponse>>
+-> Good
+    Boooorring.
+    <<jump PositiveResponse>>
+-> Terrible.
+    lol.
+    <<jump NegativeResponse>>
+===
+
+title: PositiveResponse
+position: -254,118
+group: Enthused
+---
+Idk what to put here but you're in a good mood
+===
+
+title: NegativeResponse
+position: 111,128
+color: red
+group: Unenthused
+---
+Idk what to put here but you're in a bad mood
+===

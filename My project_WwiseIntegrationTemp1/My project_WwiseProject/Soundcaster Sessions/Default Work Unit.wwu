@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{D69C04C0-28E3-4743-95B4-205E2F68D8BD}" SchemaVersion="133">
+	<SoundcasterSessions>
+		<WorkUnit Name="Default Work Unit" ID="{D69C04C0-28E3-4743-95B4-205E2F68D8BD}" PersistMode="Standalone">
+			<ChildrenList>
+				<SoundcasterSession Name="New Soundcaster Session" ID="{FB0960E1-B149-46DD-B977-5D70828AD502}">
+					<ModuleList>
+						<Module>
+							<ObjectRef Name="Footsteps" ID="{DC7469A4-DEEE-44BF-B4D4-8F6C1C10B43D}" WorkUnitID="{906CF5A2-E019-4D7D-B04D-1A369B8815E3}"/>
+							<Position X="0" Y="0"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Footsteps" ID="{98171682-9E72-407A-A7A6-D5ED619BCADC}" WorkUnitID="{85DA3E64-2C50-4C7A-BF8A-DC76A8149D38}"/>
+							<Position X="1" Y="0"/>
+						</Module>
+					</ModuleList>
+				</SoundcasterSession>
+				<SoundcasterSession Name="GameplayTest" ID="{4AD92665-4098-49BF-BDBD-D2D490A44FDA}">
+					<ModuleList>
+						<Module>
+							<ObjectRef Name="PlayGameplay" ID="{F8C7F6F5-1910-483F-A559-BCDECBA8BC26}" WorkUnitID="{85DA3E64-2C50-4C7A-BF8A-DC76A8149D38}"/>
+							<Position X="0" Y="0"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="BodyFound" ID="{13AD502B-8239-4954-A58E-3731DCD4CD1D}" WorkUnitID="{85DA3E64-2C50-4C7A-BF8A-DC76A8149D38}"/>
+							<Position X="1" Y="0"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="EndTheme" ID="{2D350174-41E0-40BC-8D2B-8F005EF04578}" WorkUnitID="{85DA3E64-2C50-4C7A-BF8A-DC76A8149D38}"/>
+							<Position X="2" Y="0"/>
+						</Module>
+					</ModuleList>
+				</SoundcasterSession>
+			</ChildrenList>
+		</WorkUnit>
+	</SoundcasterSessions>
+</WwiseDocument>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{14E2D722-DAB6-4C3F-BE35-48DEE93FE551}" SchemaVersion="133">
+	<Switches>
+		<WorkUnit Name="Default Work Unit" ID="{14E2D722-DAB6-4C3F-BE35-48DEE93FE551}" PersistMode="Standalone">
+			<ChildrenList>
+				<SwitchGroup Name="FloorTypes" ID="{775855C1-949E-4D5B-A888-5C7DA9B44D24}">
+					<ChildrenList>
+						<Switch Name="Wood" ID="{E818795E-0A91-4091-95A8-74F1748BC210}"/>
+						<Switch Name="Linoleum" ID="{8DD2EA7C-6C36-4BD3-B492-34F5570233D9}"/>
+					</ChildrenList>
+				</SwitchGroup>
+				<SwitchGroup Name="Tension" ID="{10BD24BC-F734-41BB-A477-9087A274398D}">
+					<ChildrenList>
+						<Switch Name="NoTension" ID="{BA78B690-930C-422D-BFF4-519D30B68210}"/>
+						<Switch Name="YesTension" ID="{3F4EF746-F103-421A-B624-C687773FDB75}"/>
+					</ChildrenList>
+				</SwitchGroup>
+			</ChildrenList>
+		</WorkUnit>
+	</Switches>
+</WwiseDocument>

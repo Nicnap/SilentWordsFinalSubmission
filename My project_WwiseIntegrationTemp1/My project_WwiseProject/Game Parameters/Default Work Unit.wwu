@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{95B2EA84-2BCE-4D4E-B004-FDBAB684EC23}" SchemaVersion="133">
+	<GameParameters>
+		<WorkUnit Name="Default Work Unit" ID="{95B2EA84-2BCE-4D4E-B004-FDBAB684EC23}" PersistMode="Standalone">
+			<ChildrenList>
+				<GameParameter Name="Layer" ID="{AC5B71EA-450C-458A-BB74-FC65B5A45BE2}">
+					<PropertyList>
+						<Property Name="InitialValue" Type="Real64" Value="0"/>
+					</PropertyList>
+				</GameParameter>
+			</ChildrenList>
+		</WorkUnit>
+	</GameParameters>
+</WwiseDocument>

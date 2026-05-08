@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{8FFCC8A3-887B-4A7D-96C6-BB2BDD41B338}" SchemaVersion="133">
+	<Effects>
+		<WorkUnit Name="Default Work Unit" ID="{8FFCC8A3-887B-4A7D-96C6-BB2BDD41B338}" PersistMode="Standalone">
+			<ChildrenList>
+				<Effect Name="New_Parametric_EQ" ID="{7E2714B4-62D4-4A43-917B-38CE96EC82E0}" PluginName="Wwise Parametric EQ" CompanyID="0" PluginID="105" PluginType="3">
+					<PropertyList>
+						<Property Name="FrequencyBand1" Type="Real32" Value="55.6847"/>
+						<Property Name="FrequencyBand2" Type="Real32" Value="338.2714"/>
+						<Property Name="FrequencyBand3" Type="Real32" Value="6731.143"/>
+						<Property Name="GainBand1" Type="Real32" Value="-9.692307"/>
+						<Property Name="GainBand2" Type="Real32" Value="9.518644"/>
+						<Property Name="GainBand3" Type="Real32" Value="-24"/>
+						<Property Name="OnOffBand3" Type="bool" Value="True"/>
+						<Property Name="QFactorBand2" Type="Real32" Value="0.9"/>
+						<Property Name="QFactorBand3" Type="Real32" Value="0.3"/>
+					</PropertyList>
+				</Effect>
+				<Effect Name="New_Parametric_EQ_01" ID="{CF21B42C-6BAF-4EFF-8D4C-7B0174747193}" PluginName="Wwise Parametric EQ" CompanyID="0" PluginID="105" PluginType="3">
+					<PropertyList>
+						<Property Name="FrequencyBand1" Type="Real32" Value="136.1354"/>
+						<Property Name="FrequencyBand2" Type="Real32" Value="366.9099"/>
+						<Property Name="FrequencyBand3" Type="Real32" Value="5274.806"/>
+						<Property Name="GainBand1" Type="Real32" Value="-0.4067796"/>
+						<Property Name="GainBand2" Type="Real32" Value="0.2440678"/>
+						<Property Name="GainBand3" Type="Real32" Value="-11.42069"/>
+						<Property Name="OnOffBand3" Type="bool" Value="True"/>
+						<Property Name="QFactorBand3" Type="Real32" Value="0.3"/>
+					</PropertyList>
+				</Effect>
+				<Effect Name="New_Tremolo" ID="{2BA1738E-0B3D-478A-806E-4292CEF2518C}" PluginName="Wwise Tremolo" CompanyID="0" PluginID="131" PluginType="3">
+					<PropertyList>
+						<Property Name="OutputGain" Type="Real32" Value="-8"/>
+					</PropertyList>
+				</Effect>
+				<Effect Name="New_Parametric_EQ_02" ID="{5AA0238E-CD3E-45DC-9557-B27B58E68B22}" PluginName="Wwise Parametric EQ" CompanyID="0" PluginID="105" PluginType="3">
+					<PropertyList>
+						<Property Name="FrequencyBand1" Type="Real32" Value="78.33776"/>
+						<Property Name="FrequencyBand2" Type="Real32" Value="360.9945"/>
+						<Property Name="FrequencyBand3" Type="Real32" Value="8589.565"/>
+						<Property Name="GainBand1" Type="Real32" Value="-7.77931"/>
+						<Property Name="GainBand2" Type="Real32" Value="4.468966"/>
+						<Property Name="GainBand3" Type="Real32" Value="-8.054237"/>
+						<Property Name="OnOffBand3" Type="bool" Value="True"/>
+						<Property Name="QFactorBand3" Type="Real32" Value="0.625"/>
+					</PropertyList>
+				</Effect>
+				<Effect Name="New_Parametric_EQ_03" ID="{64E6C5A9-4409-4B97-B646-7B081604EC37}" PluginName="Wwise Parametric EQ" CompanyID="0" PluginID="105" PluginType="3">
+					<PropertyList>
+						<Property Name="FrequencyBand2" Type="Real32" Value="424.7064"/>
+						<Property Name="FrequencyBand3" Type="Real32" Value="9018.777"/>
+						<Property Name="GainBand2" Type="Real32" Value="8.44138"/>
+						<Property Name="GainBand3" Type="Real32" Value="-10.09655"/>
+						<Property Name="OnOffBand3" Type="bool" Value="True"/>
+					</PropertyList>
+				</Effect>
+				<Effect Name="New_Compressor" ID="{A835C26F-372E-457B-AB76-202C06F03BCA}" PluginName="Wwise Compressor" CompanyID="0" PluginID="108" PluginType="3">
+					<PropertyList>
+						<Property Name="Ratio" Type="Real32" Value="6.9"/>
+						<Property Name="Threshold" Type="Real32" Value="-15.6"/>
+					</PropertyList>
+				</Effect>
+				<Effect Name="NadiaVox" ID="{F515C271-F9C3-4F31-BFFD-38E7F96321A3}" PluginName="Wwise Parametric EQ" CompanyID="0" PluginID="105" PluginType="3">
+					<PropertyList>
+						<Property Name="FrequencyBand1" Type="Real32" Value="86.36228"/>
+						<Property Name="FrequencyBand2" Type="Real32" Value="5815.13"/>
+						<Property Name="FrequencyBand3" Type="Real32" Value="1391.179"/>
+						<Property Name="GainBand1" Type="Real32" Value="-0.4067796"/>
+						<Property Name="GainBand2" Type="Real32" Value="-11.47119"/>
+						<Property Name="GainBand3" Type="Real32" Value="-5.776271"/>
+						<Property Name="OnOffBand3" Type="bool" Value="True"/>
+					</PropertyList>
+				</Effect>
+				<Effect Name="NadiaCompressor" ID="{3FE406A3-0CD3-422C-852D-DE9B3BA674C0}" PluginName="Wwise Compressor" CompanyID="0" PluginID="108" PluginType="3">
+					<PropertyList>
+						<Property Name="AttackTime" Type="Real32" Value="0"/>
+						<Property Name="OutputGain" Type="Real32" Value="7.7"/>
+						<Property Name="Ratio" Type="Real32" Value="4.8"/>
+						<Property Name="Threshold" Type="Real32" Value="-22.6"/>
+					</PropertyList>
+				</Effect>
+				<Effect Name="JohnCompressor" ID="{BB985525-2AD6-4A18-B016-B15C3EE8EFFA}" PluginName="Wwise Compressor" CompanyID="0" PluginID="108" PluginType="3">
+					<PropertyList>
+						<Property Name="AttackTime" Type="Real32" Value="0"/>
+						<Property Name="Ratio" Type="Real32" Value="19.1"/>
+						<Property Name="Threshold" Type="Real32" Value="-18.1"/>
+					</PropertyList>
+				</Effect>
+			</ChildrenList>
+		</WorkUnit>
+	</Effects>
+</WwiseDocument>

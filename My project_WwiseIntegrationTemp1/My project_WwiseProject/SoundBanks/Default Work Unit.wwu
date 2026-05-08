@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{1A9ECFE6-E52D-4BAD-8940-06CA24C712A0}" SchemaVersion="133">
+	<SoundBanks>
+		<WorkUnit Name="Default Work Unit" ID="{1A9ECFE6-E52D-4BAD-8940-06CA24C712A0}" PersistMode="Standalone">
+			<ChildrenList>
+				<SoundBank Name="Main" ID="{9486E1E0-035C-48EF-A084-0369789D4451}">
+					<ObjectInclusionList>
+						<ObjectRef Name="Footsteps" ID="{98171682-9E72-407A-A7A6-D5ED619BCADC}" WorkUnitID="{85DA3E64-2C50-4C7A-BF8A-DC76A8149D38}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="HallwayLong" ID="{5F81644B-8109-40CB-851A-0CA889E5BE2A}" WorkUnitID="{9B6DB028-1E34-452E-9C7F-33A443C8B3C0}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{9B6DB028-1E34-452E-9C7F-33A443C8B3C0}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Auditorium" ID="{A07CBCDF-6F5E-412C-B49B-5CDCBA810BE8}" WorkUnitID="{9B6DB028-1E34-452E-9C7F-33A443C8B3C0}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="DoorOpen" ID="{250E5B1F-3E86-41CF-9455-AC45A41FA22C}" WorkUnitID="{85DA3E64-2C50-4C7A-BF8A-DC76A8149D38}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="TextDefault" ID="{9DCD11B2-07CA-4283-BFDF-165A16D749A2}" WorkUnitID="{906CF5A2-E019-4D7D-B04D-1A369B8815E3}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="TextDefault" ID="{BD8BC77A-D56E-43F0-9C96-388CBB59C673}" WorkUnitID="{85DA3E64-2C50-4C7A-BF8A-DC76A8149D38}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Footsteps" ID="{DC7469A4-DEEE-44BF-B4D4-8F6C1C10B43D}" WorkUnitID="{906CF5A2-E019-4D7D-B04D-1A369B8815E3}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Default Work Unit" ID="{9B6DB028-1E34-452E-9C7F-33A443C8B3C0}" WorkUnitID="{9B6DB028-1E34-452E-9C7F-33A443C8B3C0}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="BodyFound" ID="{13AD502B-8239-4954-A58E-3731DCD4CD1D}" WorkUnitID="{85DA3E64-2C50-4C7A-BF8A-DC76A8149D38}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="FootstepsLinol" ID="{41C82341-85AA-4AD3-9599-31281DF39A18}" WorkUnitID="{906CF5A2-E019-4D7D-B04D-1A369B8815E3}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="HallwayStarting" ID="{3B01528E-8735-4B97-965C-EA45EAAF6433}" WorkUnitID="{9B6DB028-1E34-452E-9C7F-33A443C8B3C0}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Default Work Unit" ID="{85DA3E64-2C50-4C7A-BF8A-DC76A8149D38}" WorkUnitID="{85DA3E64-2C50-4C7A-BF8A-DC76A8149D38}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Default Work Unit" ID="{906CF5A2-E019-4D7D-B04D-1A369B8815E3}" WorkUnitID="{906CF5A2-E019-4D7D-B04D-1A369B8815E3}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="FootstepsWood" ID="{5E6535AB-6228-4DC0-A955-CCE0DEA4F832}" WorkUnitID="{906CF5A2-E019-4D7D-B04D-1A369B8815E3}" Origin="Manual" Filter="7"/>
+					</ObjectInclusionList>
+					<ObjectExclusionList/>
+					<GameSyncExclusionList/>
+				</SoundBank>
+			</ChildrenList>
+		</WorkUnit>
+	</SoundBanks>
+</WwiseDocument>

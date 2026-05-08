@@ -1,0 +1,863 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{85DA3E64-2C50-4C7A-BF8A-DC76A8149D38}" SchemaVersion="133">
+	<Events>
+		<WorkUnit Name="Default Work Unit" ID="{85DA3E64-2C50-4C7A-BF8A-DC76A8149D38}" PersistMode="Standalone">
+			<ChildrenList>
+				<Event Name="Footsteps" ID="{98171682-9E72-407A-A7A6-D5ED619BCADC}">
+					<ChildrenList>
+						<Action Name="" ID="{1AF5FD07-80B6-4D85-89F6-615480AAEC8B}" ShortID="336069154">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Footsteps" ID="{DC7469A4-DEEE-44BF-B4D4-8F6C1C10B43D}" WorkUnitID="{906CF5A2-E019-4D7D-B04D-1A369B8815E3}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Folder Name="SFX_Env" ID="{0EF872E8-2329-4F4A-BD1F-3344C347C501}" ShortID="618236612">
+					<ChildrenList>
+						<Event Name="LightFlicker" ID="{A64DFD55-AF57-43FF-B4E0-8D90EC79A102}"/>
+						<Folder Name="OpenClose" ID="{8792559D-05C2-4C6F-930E-00F3048BB40D}" ShortID="695438765">
+							<ChildrenList>
+								<Event Name="DoorOpen" ID="{250E5B1F-3E86-41CF-9455-AC45A41FA22C}">
+									<ChildrenList>
+										<Action Name="" ID="{CBB6EB45-0FC9-4B93-805A-A3A9CAAEF815}" ShortID="489595240">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="DoorOpen" ID="{1FD1ECB3-7132-40FD-8A3A-48810C883B69}" WorkUnitID="{906CF5A2-E019-4D7D-B04D-1A369B8815E3}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="CabinentOpen" ID="{65378E76-6FCE-4F5E-933E-DD0EE5A87AE4}"/>
+								<Event Name="CabinentClose" ID="{A240DA7D-4DCA-407C-8A0A-C15D06F80930}"/>
+								<Event Name="DoorClose" ID="{9FF6A699-BF21-4531-AAF4-B5F29E14B272}">
+									<ChildrenList>
+										<Action Name="" ID="{BD28DE65-3C04-4ECB-AF56-C11A43FD5149}" ShortID="165317805">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="DoorClose" ID="{17E5E8CD-3594-4884-9996-F2F8AC42CA98}" WorkUnitID="{906CF5A2-E019-4D7D-B04D-1A369B8815E3}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="CheckLocker" ID="{277865FA-16D8-45BE-8ABD-502B9A2F9D01}">
+									<ChildrenList>
+										<Action Name="" ID="{F6823B90-939D-48DB-AEB6-DDA166E84A5E}" ShortID="141567670">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="sfx_CheckLocker" ID="{6D6E73C7-0B33-4EAF-9AFB-3A69A9F2BE32}" WorkUnitID="{906CF5A2-E019-4D7D-B04D-1A369B8815E3}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+							</ChildrenList>
+						</Folder>
+						<Folder Name="Items" ID="{EA44CAF5-6DDA-42D8-AF71-ED14DC47B573}" ShortID="840875125">
+							<ChildrenList>
+								<Event Name="ItemGet" ID="{CECD3BDF-768F-4480-B39B-E168C7EC38DD}">
+									<ChildrenList>
+										<Action Name="" ID="{8C8386FB-9FDD-4E6A-B837-6AAF6E7233FC}" ShortID="953244625">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="sfx_ItemGet" ID="{65BF570F-07C1-4D2C-960F-7CB6B64C45ED}" WorkUnitID="{906CF5A2-E019-4D7D-B04D-1A369B8815E3}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="BookGet" ID="{699774B7-23FC-4A6F-B3D6-4C92160DB887}">
+									<ChildrenList>
+										<Action Name="" ID="{1C7328C8-C680-483F-A937-E40CC2159AC0}" ShortID="625463715">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="sfx_BookGet" ID="{995D9268-E605-48F2-B2DA-C08BF8982CF7}" WorkUnitID="{906CF5A2-E019-4D7D-B04D-1A369B8815E3}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="EnvelopeGet" ID="{F2DE99E0-A1BC-4109-BD75-860D4D27D535}"/>
+							</ChildrenList>
+						</Folder>
+					</ChildrenList>
+				</Folder>
+				<Folder Name="SFX_Puzzle" ID="{1F9C72D7-E9CD-4BD5-8492-43A743FF5D8A}" ShortID="909003780">
+					<ChildrenList>
+						<Folder Name="LockerPuzzle" ID="{2B860F7F-1456-42A5-9644-320C9001868E}" ShortID="708671467">
+							<ChildrenList>
+								<Event Name="KeyPad" ID="{0962BB84-0B94-418A-8C13-E08D9E1AABD1}">
+									<ChildrenList>
+										<Action Name="" ID="{A3286937-EE2A-4FA2-930E-119275E98CDB}" ShortID="603080084">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="Keypad" ID="{C4597E39-5A8A-409E-83D9-FA4315753ED7}" WorkUnitID="{906CF5A2-E019-4D7D-B04D-1A369B8815E3}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="KeyPadCorrect" ID="{98942F1E-65F9-4FD9-A5E6-70ADCDEDEF61}">
+									<ChildrenList>
+										<Action Name="" ID="{0DDD8DD3-5E20-4129-85C3-A80571770FA2}" ShortID="315616333">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="sfx_LockerOpen" ID="{12882CB6-26FD-43BF-8D45-A3891880C03B}" WorkUnitID="{906CF5A2-E019-4D7D-B04D-1A369B8815E3}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="KeyPadWrong" ID="{6B09E445-546E-4BDC-9757-D33E3952C241}">
+									<ChildrenList>
+										<Action Name="" ID="{03539151-82CD-44AF-8A79-BB3F5899D25D}" ShortID="107397459">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="sfx_KeyPadWrong" ID="{98ABCD97-D133-4408-872F-53BA198CD9D1}" WorkUnitID="{906CF5A2-E019-4D7D-B04D-1A369B8815E3}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+							</ChildrenList>
+						</Folder>
+					</ChildrenList>
+				</Folder>
+				<Folder Name="MXEvents" ID="{D5B4964A-61AA-46F6-9291-F51D2FDACA9E}" ShortID="2243088">
+					<ChildrenList>
+						<Event Name="PlayGameplay" ID="{F8C7F6F5-1910-483F-A559-BCDECBA8BC26}">
+							<ChildrenList>
+								<Action Name="" ID="{1A45BEC5-72A3-425F-AC7A-9D21EF5F63AD}" ShortID="585124925">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="3"/>
+										<Property Name="Scope" Type="int16" Value="1"/>
+									</PropertyList>
+									<ReferenceList/>
+								</Action>
+								<Action Name="" ID="{5F187930-CA8C-49D0-B748-18F8FBF4100E}" ShortID="248941139">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="23"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="NoTension" ID="{BA78B690-930C-422D-BFF4-519D30B68210}" WorkUnitID="{14E2D722-DAB6-4C3F-BE35-48DEE93FE551}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+								<Action Name="" ID="{F577CA7C-448F-418D-879A-F7AC4C299AE2}" ShortID="1052037852">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="mx_gameplay_loop" ID="{7B6EA904-7EEA-4251-9721-4967ED4EB51D}" WorkUnitID="{906CF5A2-E019-4D7D-B04D-1A369B8815E3}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="BodyFound" ID="{13AD502B-8239-4954-A58E-3731DCD4CD1D}">
+							<ChildrenList>
+								<Action Name="" ID="{4BCFD7C0-48C8-46DA-AD03-0008B9F8FC08}" ShortID="343623289">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="3"/>
+										<Property Name="Scope" Type="int16" Value="1"/>
+									</PropertyList>
+									<ReferenceList/>
+								</Action>
+								<Action Name="" ID="{31085086-9F18-4782-B154-3536E7DD3D48}" ShortID="54781059">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="sfx_curtainopen" ID="{754E48BF-C5EE-4788-800D-A73B4C8A1A13}" WorkUnitID="{906CF5A2-E019-4D7D-B04D-1A369B8815E3}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+								<Action Name="" ID="{E12FC2F5-1DF5-4E14-8E8E-9D4A9115AD31}" ShortID="807848399">
+									<PropertyList>
+										<Property Name="Delay" Type="Real64" Value="6"/>
+										<Property Name="FadeInCurve" Type="int16" Value="7"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="mx_hopelost" ID="{20DA1AC7-2FB7-4708-9578-6FBB775144D7}" WorkUnitID="{906CF5A2-E019-4D7D-B04D-1A369B8815E3}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="EndTheme" ID="{2D350174-41E0-40BC-8D2B-8F005EF04578}">
+							<ChildrenList>
+								<Action Name="" ID="{8F6D8A77-B95E-41DF-A9D3-4A52A52E6EEB}" ShortID="629066016">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="3"/>
+										<Property Name="FadeOutCurve" Type="int16" Value="1"/>
+										<Property Name="FadeTime" Type="Real64" Value="2"/>
+										<Property Name="Scope" Type="int16" Value="1"/>
+									</PropertyList>
+									<ReferenceList/>
+								</Action>
+								<Action Name="" ID="{3B9D1B05-5398-4FC4-819B-4D5C0DAEA7ED}" ShortID="562749108">
+									<PropertyList>
+										<Property Name="Delay" Type="Real64" Value="3"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="mx_end" ID="{F957AFA1-F2BB-4A5E-9926-410A4F3731AF}" WorkUnitID="{906CF5A2-E019-4D7D-B04D-1A369B8815E3}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="EndMusic" ID="{C5C3F2D3-2E81-4224-99A8-D194075883DC}">
+							<ChildrenList>
+								<Action Name="" ID="{692139DC-90B0-4453-868C-2A86AA9BED06}" ShortID="46861791">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="3"/>
+										<Property Name="FadeOutCurve" Type="int16" Value="2"/>
+										<Property Name="FadeTime" Type="Real64" Value="4"/>
+										<Property Name="Scope" Type="int16" Value="1"/>
+									</PropertyList>
+									<ReferenceList/>
+								</Action>
+							</ChildrenList>
+						</Event>
+					</ChildrenList>
+				</Folder>
+				<Folder Name="VXEvents" ID="{7E69770F-B6A6-4442-81F7-3BE2825E948F}" ShortID="163813535">
+					<ChildrenList>
+						<Folder Name="AlzarinVX" ID="{4664F66C-AC34-479D-8063-8738EE7130C7}" ShortID="1014446465">
+							<ChildrenList>
+								<Folder Name="Intro" ID="{ED5AE2AD-6AC0-4709-B6E0-E17B375960FF}" ShortID="236749909">
+									<ChildrenList>
+										<Event Name="AlzarinIntro_01" ID="{8788C333-3F6E-461F-997D-1229FEE88DB0}">
+											<ChildrenList>
+												<Action Name="" ID="{5E7C4ADE-FE70-4B81-8224-E8BE62CD9AA8}" ShortID="146719611">
+													<ReferenceList>
+														<Reference Name="Target">
+															<ObjectRef Name="alzarin_intro" ID="{4B7DAA71-A807-4427-9E7A-08CE713B5153}" WorkUnitID="{906CF5A2-E019-4D7D-B04D-1A369B8815E3}"/>
+														</Reference>
+													</ReferenceList>
+												</Action>
+											</ChildrenList>
+										</Event>
+										<Event Name="AlzarinIntro_02" ID="{FCD09ADA-568B-40AB-92EB-1420BE3937D7}">
+											<ChildrenList>
+												<Action Name="" ID="{F1F55028-8428-4925-B358-B667D078D37F}" ShortID="142266703">
+													<ReferenceList>
+														<Reference Name="Target">
+															<ObjectRef Name="alzarin_intro_1" ID="{85B0DD27-65FE-44E2-BEE1-53A803EAD1E5}" WorkUnitID="{906CF5A2-E019-4D7D-B04D-1A369B8815E3}"/>
+														</Reference>
+													</ReferenceList>
+												</Action>
+											</ChildrenList>
+										</Event>
+										<Event Name="AlzarinIntro_03" ID="{ADBE5795-5A6E-4D59-8786-EA922E640852}">
+											<ChildrenList>
+												<Action Name="" ID="{35B64573-A805-4B14-8790-55C356A3F25F}" ShortID="533301692">
+													<ReferenceList>
+														<Reference Name="Target">
+															<ObjectRef Name="alzarin_intro_2" ID="{CB895B33-2350-4162-91CD-CD0BBB6FC261}" WorkUnitID="{906CF5A2-E019-4D7D-B04D-1A369B8815E3}"/>
+														</Reference>
+													</ReferenceList>
+												</Action>
+											</ChildrenList>
+										</Event>
+										<Event Name="AlzarinIntro_04" ID="{2884C6C4-6532-4F92-9B1F-49550C1EA7A0}">
+											<ChildrenList>
+												<Action Name="" ID="{4BC7C6F1-218D-4327-B57C-520D1CE03BFC}" ShortID="247527104">
+													<ReferenceList>
+														<Reference Name="Target">
+															<ObjectRef Name="alzarin_intro_3" ID="{B8023424-832F-4F6E-A6D5-51EDDC93A79D}" WorkUnitID="{906CF5A2-E019-4D7D-B04D-1A369B8815E3}"/>
+														</Reference>
+													</ReferenceList>
+												</Action>
+											</ChildrenList>
+										</Event>
+										<Event Name="AlzarinIntro_05" ID="{5D98D7B7-1947-46F2-AD4D-C37A1D44D866}">
+											<ChildrenList>
+												<Action Name="" ID="{6FEC3711-142B-4E05-BC68-0135DC16501C}" ShortID="955790854">
+													<ReferenceList>
+														<Reference Name="Target">
+															<ObjectRef Name="alzarin_intro_4" ID="{EF36D3C8-B1CD-4DED-92A8-F2042513BEF2}" WorkUnitID="{906CF5A2-E019-4D7D-B04D-1A369B8815E3}"/>
+														</Reference>
+													</ReferenceList>
+												</Action>
+											</ChildrenList>
+										</Event>
+										<Event Name="AlzarinIntro_06" ID="{9469E840-352F-4387-9D64-800248D5268E}">
+											<ChildrenList>
+												<Action Name="" ID="{3BA1DA29-757A-482C-B2EC-D18E9C34DF21}" ShortID="388254470">
+													<ReferenceList>
+														<Reference Name="Target">
+															<ObjectRef Name="alzarin_intro_5" ID="{7BA95A30-A8EE-4818-AC84-A0958B5D2534}" WorkUnitID="{906CF5A2-E019-4D7D-B04D-1A369B8815E3}"/>
+														</Reference>
+													</ReferenceList>
+												</Action>
+											</ChildrenList>
+										</Event>
+										<Event Name="AlzarinIntro_07" ID="{55D49968-EAD9-4194-9A25-247C080BCB8B}">
+											<ChildrenList>
+												<Action Name="" ID="{98771955-8B9E-4B43-B9E7-7B6C963A3760}" ShortID="454727090">
+													<ReferenceList>
+														<Reference Name="Target">
+															<ObjectRef Name="alzarin_intro_6" ID="{0181A57D-FE57-44CF-A9FC-65EE03AC0E3B}" WorkUnitID="{906CF5A2-E019-4D7D-B04D-1A369B8815E3}"/>
+														</Reference>
+													</ReferenceList>
+												</Action>
+											</ChildrenList>
+										</Event>
+										<Event Name="AlzarinIntro_08" ID="{85DBFABA-8A11-4CB3-A3DD-C3E8C0F85958}">
+											<ChildrenList>
+												<Action Name="" ID="{61FC1A99-F5C0-4897-B3BF-F03D6A8E81FF}" ShortID="940227719">
+													<ReferenceList>
+														<Reference Name="Target">
+															<ObjectRef Name="alzarin_intro_7" ID="{49CD4F8B-1FD8-4031-BF78-D15F61B5DC0A}" WorkUnitID="{906CF5A2-E019-4D7D-B04D-1A369B8815E3}"/>
+														</Reference>
+													</ReferenceList>
+												</Action>
+											</ChildrenList>
+										</Event>
+										<Event Name="AlzarinIntro_09" ID="{4EA01718-9407-48B7-8A55-A793834BEDB7}">
+											<ChildrenList>
+												<Action Name="" ID="{44896834-C886-40AD-8E2E-404D6CA43EBA}" ShortID="515601064">
+													<ReferenceList>
+														<Reference Name="Target">
+															<ObjectRef Name="alzarin_intro_8" ID="{9BC5F102-0439-4B58-9AB3-97F006E8BE6E}" WorkUnitID="{906CF5A2-E019-4D7D-B04D-1A369B8815E3}"/>
+														</Reference>
+													</ReferenceList>
+												</Action>
+											</ChildrenList>
+										</Event>
+										<Event Name="AlzarinIntro_10" ID="{DD0D8CCE-7CB7-4D4A-857F-8AFBCFA296DD}">
+											<ChildrenList>
+												<Action Name="" ID="{8107F278-E86E-4042-9E1B-5EF877C43697}" ShortID="910196918">
+													<ReferenceList>
+														<Reference Name="Target">
+															<ObjectRef Name="alzarin_intro_9" ID="{B43B1521-D45C-4A33-BF70-488D381F669C}" WorkUnitID="{906CF5A2-E019-4D7D-B04D-1A369B8815E3}"/>
+														</Reference>
+													</ReferenceList>
+												</Action>
+											</ChildrenList>
+										</Event>
+										<Event Name="AlzarinIntro_11" ID="{8C1F05B0-326D-46B0-BDA4-7A6E8474FEDA}">
+											<ChildrenList>
+												<Action Name="" ID="{7EA862B3-D997-4DE1-B9DE-BF728F0E4778}" ShortID="497074530">
+													<ReferenceList>
+														<Reference Name="Target">
+															<ObjectRef Name="alzarin_intro_10" ID="{2554DA23-4881-4957-B598-6308CBD3F2F7}" WorkUnitID="{906CF5A2-E019-4D7D-B04D-1A369B8815E3}"/>
+														</Reference>
+													</ReferenceList>
+												</Action>
+											</ChildrenList>
+										</Event>
+										<Event Name="AlzarinIntro_12" ID="{4C3F29DD-D9DD-4628-8846-0D1FFF58117B}">
+											<ChildrenList>
+												<Action Name="" ID="{F9BE51F1-6406-43C6-9B5B-D0461A249BD1}" ShortID="576106300">
+													<ReferenceList>
+														<Reference Name="Target">
+															<ObjectRef Name="alzarin_intro_11" ID="{F06A1E78-9EC2-4639-A41F-867D0B5B6ED9}" WorkUnitID="{906CF5A2-E019-4D7D-B04D-1A369B8815E3}"/>
+														</Reference>
+													</ReferenceList>
+												</Action>
+											</ChildrenList>
+										</Event>
+										<Event Name="AlzarinIntro_13" ID="{E265E2E4-37AF-45E2-9820-E96D227431F5}">
+											<ChildrenList>
+												<Action Name="" ID="{C6D97083-D8FB-4347-B302-E3CEF3C19CD6}" ShortID="60015592">
+													<ReferenceList>
+														<Reference Name="Target">
+															<ObjectRef Name="alzarin_intro_12" ID="{D6BE95AB-CC03-420C-A44F-A5CD715D58FA}" WorkUnitID="{906CF5A2-E019-4D7D-B04D-1A369B8815E3}"/>
+														</Reference>
+													</ReferenceList>
+												</Action>
+											</ChildrenList>
+										</Event>
+									</ChildrenList>
+								</Folder>
+								<Event Name="AlzNeutral" ID="{7A843CF8-4836-42A0-8399-C97AA64497CB}">
+									<ChildrenList>
+										<Action Name="" ID="{C635628B-36C0-4D21-8963-F4FEAD3899BE}" ShortID="476552989">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="AlzNeutralResponse" ID="{54182913-9C43-41B5-ACE0-9C1709586268}" WorkUnitID="{906CF5A2-E019-4D7D-B04D-1A369B8815E3}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="AlzPositive" ID="{DA9DEB81-08ED-427F-8F7F-693A1A39AEF9}">
+									<ChildrenList>
+										<Action Name="" ID="{FC2EC1DA-298C-407E-961C-88B587E4D95A}" ShortID="293299281">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="AlzPositiveResponse" ID="{E8ADE63A-C6B4-47B6-96FA-5C81D75F514D}" WorkUnitID="{906CF5A2-E019-4D7D-B04D-1A369B8815E3}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="AlzNegative" ID="{0840924F-24C4-4DB2-8DBE-4D3043BC23D4}">
+									<ChildrenList>
+										<Action Name="" ID="{3BA972D0-2DEC-48E2-93DC-E6C21E21B989}" ShortID="979686616">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="AlzNegativeResponse" ID="{04A179E8-B73D-4A2B-911A-E3112632F855}" WorkUnitID="{906CF5A2-E019-4D7D-B04D-1A369B8815E3}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+							</ChildrenList>
+						</Folder>
+						<Folder Name="FinnVX" ID="{23300168-9D2C-45FF-A804-46306AF1EA90}" ShortID="356011915">
+							<ChildrenList>
+								<Folder Name="Intro" ID="{4C81CB3E-D51C-4EA9-A5E0-7D0E19742E26}" ShortID="200150383">
+									<ChildrenList>
+										<Event Name="FinnIntro_01" ID="{127CC387-B2AC-42CA-B6E3-B1FE5BF6EC71}">
+											<ChildrenList>
+												<Action Name="" ID="{537A5346-36F1-4B6E-9647-114EA42C298B}" ShortID="959960813">
+													<ReferenceList>
+														<Reference Name="Target">
+															<ObjectRef Name="FinnIntro" ID="{FAA7EE20-CF23-40EC-A4B4-FAEE305E0FC2}" WorkUnitID="{906CF5A2-E019-4D7D-B04D-1A369B8815E3}"/>
+														</Reference>
+													</ReferenceList>
+												</Action>
+											</ChildrenList>
+										</Event>
+										<Event Name="FinnIntro_02" ID="{BDA78F05-6A81-45D4-8712-0B663FBEE26A}">
+											<ChildrenList>
+												<Action Name="" ID="{6E2231DA-AD86-4AE0-848D-7C0C0798AB84}" ShortID="831938353">
+													<ReferenceList>
+														<Reference Name="Target">
+															<ObjectRef Name="FinnIntro_1" ID="{256F1A50-DA81-4336-8EAE-8875E7942DAC}" WorkUnitID="{906CF5A2-E019-4D7D-B04D-1A369B8815E3}"/>
+														</Reference>
+													</ReferenceList>
+												</Action>
+											</ChildrenList>
+										</Event>
+										<Event Name="FinnIntro_03" ID="{32F76794-C299-492C-97FF-7287C5A02BE5}">
+											<ChildrenList>
+												<Action Name="" ID="{0B557CD2-7157-4CA0-A612-E0CBD241E55F}" ShortID="550693770">
+													<ReferenceList>
+														<Reference Name="Target">
+															<ObjectRef Name="FinnIntro_2" ID="{C3BF1576-B65F-4F14-A3D8-85B2D3D9A317}" WorkUnitID="{906CF5A2-E019-4D7D-B04D-1A369B8815E3}"/>
+														</Reference>
+													</ReferenceList>
+												</Action>
+											</ChildrenList>
+										</Event>
+										<Event Name="FinnIntro_04" ID="{AD59DAD4-8FC6-466D-9385-D32EAA219BD7}">
+											<ChildrenList>
+												<Action Name="" ID="{ECAEFD21-2E7F-4B07-BDE2-764A76A8CA53}" ShortID="525994888">
+													<ReferenceList>
+														<Reference Name="Target">
+															<ObjectRef Name="FinnIntro_3" ID="{8BB0EECA-CB30-4524-96C2-42F6518DB5C5}" WorkUnitID="{906CF5A2-E019-4D7D-B04D-1A369B8815E3}"/>
+														</Reference>
+													</ReferenceList>
+												</Action>
+											</ChildrenList>
+										</Event>
+										<Event Name="FinnIntro_05" ID="{58FE2CD7-0E16-42CD-BF0D-2D91541D46AF}">
+											<ChildrenList>
+												<Action Name="" ID="{9487D49B-D3C9-4A29-A0EE-670D4468D1BE}" ShortID="272974127">
+													<ReferenceList>
+														<Reference Name="Target">
+															<ObjectRef Name="FinnIntro_4" ID="{36CBC507-991D-432E-B5F8-2CD5C5CB07E5}" WorkUnitID="{906CF5A2-E019-4D7D-B04D-1A369B8815E3}"/>
+														</Reference>
+													</ReferenceList>
+												</Action>
+											</ChildrenList>
+										</Event>
+										<Event Name="FinnIntro_06" ID="{C4BD32C3-02A7-4D6C-AB4F-F15DDE4DB3C3}">
+											<ChildrenList>
+												<Action Name="" ID="{23E6C4B9-D450-4EDF-90F7-3E499C73F057}" ShortID="832529852">
+													<ReferenceList>
+														<Reference Name="Target">
+															<ObjectRef Name="FinnIntro_5" ID="{7DDC546C-9DED-4A32-BF47-52E97237D24E}" WorkUnitID="{906CF5A2-E019-4D7D-B04D-1A369B8815E3}"/>
+														</Reference>
+													</ReferenceList>
+												</Action>
+											</ChildrenList>
+										</Event>
+										<Event Name="FinnIntro_07" ID="{5AB75B60-301C-43C3-B5E7-F5986C4DA1AB}">
+											<ChildrenList>
+												<Action Name="" ID="{28ACAE2D-B678-474B-B0C5-CDFFD1115ED9}" ShortID="61210762">
+													<ReferenceList>
+														<Reference Name="Target">
+															<ObjectRef Name="FinnIntro_6" ID="{682E8CA6-4443-4C3B-8FF8-04AC8B249925}" WorkUnitID="{906CF5A2-E019-4D7D-B04D-1A369B8815E3}"/>
+														</Reference>
+													</ReferenceList>
+												</Action>
+											</ChildrenList>
+										</Event>
+										<Event Name="FinnIntro_08" ID="{E0F7BA39-7B97-42CD-A066-18198A41D242}">
+											<ChildrenList>
+												<Action Name="" ID="{1E87F062-CA9E-4AE5-AC8D-B343FE3B58E5}" ShortID="991106602">
+													<ReferenceList>
+														<Reference Name="Target">
+															<ObjectRef Name="FinnIntro_7" ID="{7362F4D6-D83B-44AD-8BCF-276EF67CB208}" WorkUnitID="{906CF5A2-E019-4D7D-B04D-1A369B8815E3}"/>
+														</Reference>
+													</ReferenceList>
+												</Action>
+											</ChildrenList>
+										</Event>
+										<Event Name="FinnIntro_09" ID="{B5DF5A31-97F8-4A95-9E71-A913136C6B4A}">
+											<ChildrenList>
+												<Action Name="" ID="{FC48D49E-D7FE-4765-9E71-2D39153DF670}" ShortID="35377673">
+													<ReferenceList>
+														<Reference Name="Target">
+															<ObjectRef Name="FinnIntro_8" ID="{7E4106C8-D124-482E-A005-CB490C142676}" WorkUnitID="{906CF5A2-E019-4D7D-B04D-1A369B8815E3}"/>
+														</Reference>
+													</ReferenceList>
+												</Action>
+											</ChildrenList>
+										</Event>
+										<Event Name="FinnIntro_10" ID="{F86E0E9B-A615-47D7-8066-03CF8F1A3EFC}">
+											<ChildrenList>
+												<Action Name="" ID="{3318DC30-7C80-4947-B9B7-1E142D8516AC}" ShortID="891322645">
+													<ReferenceList>
+														<Reference Name="Target">
+															<ObjectRef Name="FinnIntro_9" ID="{9B038D78-2C92-4ED4-8284-03F9015C1EAC}" WorkUnitID="{906CF5A2-E019-4D7D-B04D-1A369B8815E3}"/>
+														</Reference>
+													</ReferenceList>
+												</Action>
+											</ChildrenList>
+										</Event>
+										<Event Name="FinnIntro_11" ID="{311E833E-8B4F-4AA9-B25B-54091A57A76E}">
+											<ChildrenList>
+												<Action Name="" ID="{DCB97CCC-7B46-483B-B775-7162484B7545}" ShortID="535122259">
+													<ReferenceList>
+														<Reference Name="Target">
+															<ObjectRef Name="FinnIntro_10" ID="{2A99650A-F941-4CE2-AC39-6D09C4B08806}" WorkUnitID="{906CF5A2-E019-4D7D-B04D-1A369B8815E3}"/>
+														</Reference>
+													</ReferenceList>
+												</Action>
+											</ChildrenList>
+										</Event>
+										<Event Name="FinnIntro_12" ID="{EC17DE53-4205-44DA-A44C-2A9BDB4F5E98}">
+											<ChildrenList>
+												<Action Name="" ID="{F8FE644A-4A00-4AF2-8382-8C76B6A59499}" ShortID="529217553">
+													<ReferenceList>
+														<Reference Name="Target">
+															<ObjectRef Name="FinnIntro_11" ID="{8F679F8C-F752-4E94-BE23-1882FAB01C22}" WorkUnitID="{906CF5A2-E019-4D7D-B04D-1A369B8815E3}"/>
+														</Reference>
+													</ReferenceList>
+												</Action>
+											</ChildrenList>
+										</Event>
+									</ChildrenList>
+								</Folder>
+								<Event Name="FinnNeutral" ID="{8AA7F370-345F-43C6-8910-9082410DCFDB}">
+									<ChildrenList>
+										<Action Name="" ID="{6CFF98AE-893C-43B7-8FBB-E8D3E6A63E7A}" ShortID="895289561">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="FinnNeutral" ID="{7ABDDDC2-0D76-40F9-AC7F-AAB3B448E222}" WorkUnitID="{906CF5A2-E019-4D7D-B04D-1A369B8815E3}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="FinnPositive" ID="{AE628EAE-0C8B-44A0-AAF1-415A5D5E107F}">
+									<ChildrenList>
+										<Action Name="" ID="{145C6145-43DD-4157-B74C-44E72E2EB3F4}" ShortID="1069878891">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="FinnPositive" ID="{1EC2060A-767E-48A3-A3CB-81FB37E8E1F2}" WorkUnitID="{906CF5A2-E019-4D7D-B04D-1A369B8815E3}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="FinnNegative" ID="{42BBDAF8-25F2-4E0A-B76C-837531B83A62}">
+									<ChildrenList>
+										<Action Name="" ID="{68FC59FE-0126-4F07-A771-82072CBE2D71}" ShortID="607169909">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="FinnNegative" ID="{E5C483B4-CB5A-465D-AE5D-9F0F95DAD437}" WorkUnitID="{906CF5A2-E019-4D7D-B04D-1A369B8815E3}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+							</ChildrenList>
+						</Folder>
+						<Folder Name="CoralineVX" ID="{3E99468E-A03D-4061-936C-DBCB4257C456}" ShortID="615714499">
+							<ChildrenList>
+								<Event Name="CorPositive" ID="{B94D8B1D-E3F2-4316-9957-B196DE16B3B0}">
+									<ChildrenList>
+										<Action Name="" ID="{099C0F83-3F32-44D8-9784-FE18018EF741}" ShortID="150844276">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="CorPositive" ID="{B4817E6B-EDE8-4362-ABFE-DBC440BD21EC}" WorkUnitID="{906CF5A2-E019-4D7D-B04D-1A369B8815E3}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="CorNeutral" ID="{BD4E2F4B-0FBD-4BA1-A8E9-626A7B541FAC}">
+									<ChildrenList>
+										<Action Name="" ID="{EDA52084-AA71-4CFA-BEF3-58F6DEFED2FC}" ShortID="79141871">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="CorNeutral" ID="{824180D6-118D-4222-BFBD-313205BD30D2}" WorkUnitID="{906CF5A2-E019-4D7D-B04D-1A369B8815E3}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="CorNegative" ID="{5C9B261A-A961-4B4C-8347-E12B1657755C}">
+									<ChildrenList>
+										<Action Name="" ID="{60A148FE-4955-47CF-8D2D-52E46E4D7FF8}" ShortID="351806150">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="CorNegative" ID="{8CAFAFD8-B8B0-4CC9-A41E-7D2A172A960E}" WorkUnitID="{906CF5A2-E019-4D7D-B04D-1A369B8815E3}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Folder Name="Intro" ID="{3F9D2689-E3B6-4416-992D-B9FBE3D84A69}" ShortID="965225475">
+									<ChildrenList>
+										<Event Name="CoralineIntro_01" ID="{7E5B9B36-700A-4E88-A738-EB827EAE21EC}">
+											<ChildrenList>
+												<Action Name="" ID="{B99C07D4-2391-45F5-ACCB-A07180E86750}" ShortID="607037165">
+													<ReferenceList>
+														<Reference Name="Target">
+															<ObjectRef Name="CoralineIntro" ID="{10453F6B-A405-48E5-A3CF-82291A350BC3}" WorkUnitID="{906CF5A2-E019-4D7D-B04D-1A369B8815E3}"/>
+														</Reference>
+													</ReferenceList>
+												</Action>
+											</ChildrenList>
+										</Event>
+										<Event Name="CoralineIntro_02" ID="{BC88C2DE-8E97-4F2C-871B-89F755EAB70E}">
+											<ChildrenList>
+												<Action Name="" ID="{0DA09244-3E7B-42AD-81D4-E5C1B4FF8C9D}" ShortID="715313693">
+													<ReferenceList>
+														<Reference Name="Target">
+															<ObjectRef Name="CoralineIntro_1" ID="{120DA3D5-8EE8-44B4-95E8-0A40A84507CD}" WorkUnitID="{906CF5A2-E019-4D7D-B04D-1A369B8815E3}"/>
+														</Reference>
+													</ReferenceList>
+												</Action>
+											</ChildrenList>
+										</Event>
+										<Event Name="CoralineIntro_03" ID="{51F28D4B-689B-46A0-BC1A-26987587F68B}">
+											<ChildrenList>
+												<Action Name="" ID="{9CD410F4-4002-473B-93ED-740D71DB74A4}" ShortID="109280175">
+													<ReferenceList>
+														<Reference Name="Target">
+															<ObjectRef Name="CoralineIntro_2" ID="{39E1A421-0A66-469C-BFCF-6ABADFA703A9}" WorkUnitID="{906CF5A2-E019-4D7D-B04D-1A369B8815E3}"/>
+														</Reference>
+													</ReferenceList>
+												</Action>
+											</ChildrenList>
+										</Event>
+										<Event Name="CoralineIntro_04" ID="{2FD006E4-1FF5-4DEA-A26A-19536697651B}">
+											<ChildrenList>
+												<Action Name="" ID="{F399D132-B822-4ABE-9EE4-F86E56C9DF74}" ShortID="716293009">
+													<ReferenceList>
+														<Reference Name="Target">
+															<ObjectRef Name="CoralineIntro_3" ID="{C5DEFD8E-3DBD-40AB-8953-C280087BCE40}" WorkUnitID="{906CF5A2-E019-4D7D-B04D-1A369B8815E3}"/>
+														</Reference>
+													</ReferenceList>
+												</Action>
+											</ChildrenList>
+										</Event>
+										<Event Name="CoralineIntro_05" ID="{13691258-9D1D-4529-9FBB-82A4EE318B12}">
+											<ChildrenList>
+												<Action Name="" ID="{1C5949F8-677D-4CCA-9683-D2E231EAFF49}" ShortID="243520168">
+													<ReferenceList>
+														<Reference Name="Target">
+															<ObjectRef Name="CoralineIntro_4" ID="{C8A1D2E4-1C7D-4B11-8A5F-13F28EBC58D7}" WorkUnitID="{906CF5A2-E019-4D7D-B04D-1A369B8815E3}"/>
+														</Reference>
+													</ReferenceList>
+												</Action>
+											</ChildrenList>
+										</Event>
+										<Event Name="CoralineIntro_06" ID="{F47EE16A-DBEE-41DA-9A22-635BEC8B0EFA}">
+											<ChildrenList>
+												<Action Name="" ID="{CA1C1C60-E85E-49AC-9793-3914B7769F57}" ShortID="861300631">
+													<ReferenceList>
+														<Reference Name="Target">
+															<ObjectRef Name="CoralineIntro_5" ID="{94A504CF-DD36-4268-B880-2235AC9F870D}" WorkUnitID="{906CF5A2-E019-4D7D-B04D-1A369B8815E3}"/>
+														</Reference>
+													</ReferenceList>
+												</Action>
+											</ChildrenList>
+										</Event>
+										<Event Name="CoralineIntro_07" ID="{B7B09356-50F2-4E00-960E-707ADEDD9C8B}">
+											<ChildrenList>
+												<Action Name="" ID="{2EC80C4E-0D19-4C15-8384-E81D0D409D46}" ShortID="537909559">
+													<ReferenceList>
+														<Reference Name="Target">
+															<ObjectRef Name="CoralineIntro_6" ID="{616D5CCA-8860-4043-8AC2-FC5248CE7FB7}" WorkUnitID="{906CF5A2-E019-4D7D-B04D-1A369B8815E3}"/>
+														</Reference>
+													</ReferenceList>
+												</Action>
+											</ChildrenList>
+										</Event>
+										<Event Name="CoralineIntro_08" ID="{CE2E4BAE-C222-4EB1-8B0A-4C6D8BC47666}">
+											<ChildrenList>
+												<Action Name="" ID="{CA9FDBE9-378A-409F-9C67-0608A6B59CDD}" ShortID="611115097">
+													<ReferenceList>
+														<Reference Name="Target">
+															<ObjectRef Name="CoralineIntro_7" ID="{86D6EF76-59D1-4DD4-AF23-CF9EE869C35F}" WorkUnitID="{906CF5A2-E019-4D7D-B04D-1A369B8815E3}"/>
+														</Reference>
+													</ReferenceList>
+												</Action>
+											</ChildrenList>
+										</Event>
+										<Event Name="CoralineIntro_09" ID="{121B5E25-67E1-435D-8069-6BB763DAF747}">
+											<ChildrenList>
+												<Action Name="" ID="{8C8366C2-8614-4C2B-9588-6B113BBD515E}" ShortID="501811625">
+													<ReferenceList>
+														<Reference Name="Target">
+															<ObjectRef Name="CoralineIntro_8" ID="{C2C5F3D6-EBD3-435A-99A3-7628C1D8EC79}" WorkUnitID="{906CF5A2-E019-4D7D-B04D-1A369B8815E3}"/>
+														</Reference>
+													</ReferenceList>
+												</Action>
+											</ChildrenList>
+										</Event>
+										<Event Name="CoralineIntro_10" ID="{81E71E9B-99BB-4191-B260-E735B163A493}">
+											<ChildrenList>
+												<Action Name="" ID="{1CF87FDB-F26E-4965-A796-53C7AB2DB10B}" ShortID="262431688">
+													<ReferenceList>
+														<Reference Name="Target">
+															<ObjectRef Name="CoralineIntro_9" ID="{2DBCE12B-C34E-486B-ADB2-5F08546A730B}" WorkUnitID="{906CF5A2-E019-4D7D-B04D-1A369B8815E3}"/>
+														</Reference>
+													</ReferenceList>
+												</Action>
+											</ChildrenList>
+										</Event>
+										<Event Name="CoralineIntro_11" ID="{44F236D6-D94E-4E7F-A462-2D5C48A11A42}">
+											<ChildrenList>
+												<Action Name="" ID="{259A8562-EC36-41F3-A619-AB98FDD06439}" ShortID="166591254">
+													<ReferenceList>
+														<Reference Name="Target">
+															<ObjectRef Name="CoralineIntro_10" ID="{17292CD4-552E-4FCC-830E-3F914B22EA13}" WorkUnitID="{906CF5A2-E019-4D7D-B04D-1A369B8815E3}"/>
+														</Reference>
+													</ReferenceList>
+												</Action>
+											</ChildrenList>
+										</Event>
+										<Event Name="CoralineIntro_12" ID="{EEE22911-C739-41AE-9A17-8D90FB815BC3}">
+											<ChildrenList>
+												<Action Name="" ID="{2049A881-380B-4AD6-8C5A-402AC689280B}" ShortID="649216762">
+													<ReferenceList>
+														<Reference Name="Target">
+															<ObjectRef Name="CoralineIntro_11" ID="{6264C57A-7FE1-4450-83F8-1D062AFA6448}" WorkUnitID="{906CF5A2-E019-4D7D-B04D-1A369B8815E3}"/>
+														</Reference>
+													</ReferenceList>
+												</Action>
+											</ChildrenList>
+										</Event>
+										<Event Name="CoralineIntro_13" ID="{9D64C9B7-3027-491A-BCB1-DE8D4846BF17}">
+											<ChildrenList>
+												<Action Name="" ID="{125380C7-C5B1-4AD7-AC16-B71349072EB6}" ShortID="623355025">
+													<ReferenceList>
+														<Reference Name="Target">
+															<ObjectRef Name="CoralineIntro_12" ID="{5267835B-E22B-4200-80CC-3C4C07AF2762}" WorkUnitID="{906CF5A2-E019-4D7D-B04D-1A369B8815E3}"/>
+														</Reference>
+													</ReferenceList>
+												</Action>
+											</ChildrenList>
+										</Event>
+										<Event Name="CoralineIntro_14" ID="{13C18827-D98D-4781-9730-93959CE87C92}">
+											<ChildrenList>
+												<Action Name="" ID="{EE14CA10-87BA-4D2E-A498-1BC89A115F5F}" ShortID="616366962">
+													<ReferenceList>
+														<Reference Name="Target">
+															<ObjectRef Name="CoralineIntro_13" ID="{A3710F57-24D0-459D-AB17-B4385094281D}" WorkUnitID="{906CF5A2-E019-4D7D-B04D-1A369B8815E3}"/>
+														</Reference>
+													</ReferenceList>
+												</Action>
+											</ChildrenList>
+										</Event>
+										<Event Name="CoralineIntro_15" ID="{E232A896-6611-4D76-BDBB-07A9CB416C52}">
+											<ChildrenList>
+												<Action Name="" ID="{D26D283B-005E-4C79-BBB1-9BF1B7900D84}" ShortID="771708392">
+													<ReferenceList>
+														<Reference Name="Target">
+															<ObjectRef Name="CoralineIntro_14" ID="{51011EF1-AF25-4854-BE2F-ED2324A1EB4F}" WorkUnitID="{906CF5A2-E019-4D7D-B04D-1A369B8815E3}"/>
+														</Reference>
+													</ReferenceList>
+												</Action>
+											</ChildrenList>
+										</Event>
+										<Event Name="CoralineIntro_16" ID="{A7532206-3E7B-42AF-B4BF-D8719FCDF973}">
+											<ChildrenList>
+												<Action Name="" ID="{6B0700D9-A49D-4860-BCE2-7E1A14D9580C}" ShortID="288247107">
+													<ReferenceList>
+														<Reference Name="Target">
+															<ObjectRef Name="CoralineIntro_15" ID="{C32E584D-04AD-4BAD-9B9F-B7F22F6C67F3}" WorkUnitID="{906CF5A2-E019-4D7D-B04D-1A369B8815E3}"/>
+														</Reference>
+													</ReferenceList>
+												</Action>
+											</ChildrenList>
+										</Event>
+										<Event Name="CoralineIntro_17" ID="{C12B5AB3-1993-4A50-B5C6-12F04A1BA45D}">
+											<ChildrenList>
+												<Action Name="" ID="{29B06E41-0E7A-4891-8C70-E0526FC6EF8B}" ShortID="456103177">
+													<ReferenceList>
+														<Reference Name="Target">
+															<ObjectRef Name="CoralineIntro_16" ID="{69C19095-270E-4520-8F2F-2221DBE9522F}" WorkUnitID="{906CF5A2-E019-4D7D-B04D-1A369B8815E3}"/>
+														</Reference>
+													</ReferenceList>
+												</Action>
+											</ChildrenList>
+										</Event>
+										<Event Name="CoralineIntro_18" ID="{3E00ECE1-F7FC-4806-BDF9-7E172AB3C2DE}">
+											<ChildrenList>
+												<Action Name="" ID="{DD0EC2C5-10FF-4351-9949-6BC1FA506F58}" ShortID="643113165">
+													<ReferenceList>
+														<Reference Name="Target">
+															<ObjectRef Name="CoralineIntro_17" ID="{563F7624-C2F2-4B83-A9D7-A858DFF1627A}" WorkUnitID="{906CF5A2-E019-4D7D-B04D-1A369B8815E3}"/>
+														</Reference>
+													</ReferenceList>
+												</Action>
+											</ChildrenList>
+										</Event>
+										<Event Name="CoralineIntro_19" ID="{9BBF0B6D-7177-4716-9D3F-809C829A6A1B}">
+											<ChildrenList>
+												<Action Name="" ID="{384CCA54-E3CD-44F8-B720-937679EE06A6}" ShortID="814903618">
+													<ReferenceList>
+														<Reference Name="Target">
+															<ObjectRef Name="CoralineIntro_18" ID="{38A59ACF-8055-429B-998E-DA123B1CAF1C}" WorkUnitID="{906CF5A2-E019-4D7D-B04D-1A369B8815E3}"/>
+														</Reference>
+													</ReferenceList>
+												</Action>
+											</ChildrenList>
+										</Event>
+										<Event Name="CoralineIntro_20" ID="{B79C811C-308C-4301-A6C9-33CFB592D7C1}"/>
+									</ChildrenList>
+								</Folder>
+							</ChildrenList>
+						</Folder>
+						<Event Name="TextDefault" ID="{BD8BC77A-D56E-43F0-9C96-388CBB59C673}">
+							<ChildrenList>
+								<Action Name="" ID="{3C1464C4-5CB9-4942-86EF-1770F7B9DD87}" ShortID="131475749">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="TextDefault" ID="{9DCD11B2-07CA-4283-BFDF-165A16D749A2}" WorkUnitID="{906CF5A2-E019-4D7D-B04D-1A369B8815E3}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+					</ChildrenList>
+				</Folder>
+				<Event Name="SFXUIClick" ID="{44208F63-F7D5-44C0-99A7-707073F5A2F5}">
+					<ChildrenList>
+						<Action Name="" ID="{E385A20F-4A8F-4344-89F1-5CB56B34C30B}" ShortID="9639589">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="UIClick" ID="{D3D30275-4E52-4099-A27D-E268BBC692B9}" WorkUnitID="{906CF5A2-E019-4D7D-B04D-1A369B8815E3}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+			</ChildrenList>
+		</WorkUnit>
+	</Events>
+</WwiseDocument>
